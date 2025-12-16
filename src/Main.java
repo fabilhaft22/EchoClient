@@ -1,0 +1,10 @@
+import utils.*;
+
+public class Main {
+    public static void main(String[] args) {
+        EchoClient EC = new EchoClient("", 7);
+
+        EC.sendMessageToServer();
+
+    }
+}
